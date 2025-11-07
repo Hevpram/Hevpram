@@ -7,7 +7,7 @@ I'm currently actively exploring cybersecurity, dApps, and back-end services.
 - 🔭 I’m currently studying at Udayana University</a>
 - 🌱 I’m currently learning about Web3 technology for back-end apps
 - 💬 Feel free to ask me about web development or cybersecurity
-- 📫 How to reach me: <a href=".">@hevanpramanaa_</a>
+- 📫 How to reach me: <a href="https://www.instagram.com/hevanpramanaa_?igsh=MTQ5MGI2cXRra3M1bg==">@hevanpramanaa_</a>
 
 ## 📚 Currently Learning
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat&logo=owasp&logoColor=white)
@@ -34,6 +34,6 @@ I'm currently actively exploring cybersecurity, dApps, and back-end services.
 </p>
 
 ### Reach me at
-- <a href=".">LinkedIn</a>
+- <a href="https://www.instagram.com/hevanpramanaa_?igsh=MTQ5MGI2cXRra3M1bg==">Instagram</a>
 - dekvan2007@gmail.com
-- <a href="https://google.com">hevan</a>
+- <a href="https://google.com">Hevan</a>
